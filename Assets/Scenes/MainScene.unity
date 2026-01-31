@@ -1,0 +1,482 @@
+--- !u!1 &1001
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 100100000}
+  - component: {fileID: 100100001}
+  - component: {fileID: 100100002}
+  - component: {fileID: 100100003}
+  m_Layer: 0
+  m_Name: Main Camera
+  m_TagString: MainCamera
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!104 &100100000
+Camera:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 2
+  m_Enabled: 1
+  m_CullingMask:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_Depth: 0
+  m_NearClipPlane: 0.30000001192092896
+  m_FarClipPlane: 1000
+  m_FieldOfView: 60
+  m_Ortho: 0
+  m_OrthoSize: 5
+  m_DrawDistance: 1000
+  m_BackGroundColor: {r: 0.1960784340620041, g: 0.3019607853889465, b: 0.4745098114013672, a: 1}
+  m_ClearFlags: 1
+  m_ClearStencil: 0
+  m_AllowHDR: 1
+  m_AllowMSAA: 1
+  m_ForceIntoRT: 0
+  m_EditorGUILastSelected: 0
+  m_EditorOnSceneGUI: 1
+  m_EditorRendering: 0
+--- !u!21 &100100001
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: -10}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_RootOrder: 0
+--- !u!24 &100100002
+AudioListener:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 2
+  m_Enabled: 1
+--- !u!88 &100100003
+FlareLayer:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 2
+  m_Enabled: 1
+--- !u!1 &1002
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 100200000}
+  - component: {fileID: 100200001}
+  m_Layer: 0
+  m_Name: Directional Light
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!108 &100200000
+Light:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 4
+  m_Enabled: 1
+  m_Type: 1
+  m_Range: 10
+  m_Intensity: 1
+  m_BounceIntensity: 1
+  m_Color: {r: 1, g: 0.9607843, b: 0.9019608}
+  m_CullingMask:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_SpotAngle: 30
+  m_ShadowBias: 0.05000000074505806
+  m_ShadowNormalBias: 0.4000000059604645
+  m_ShadowSoftness: 0
+  m_ShadowSoftnessFade: 1
+  m_ShadowStrength: 1
+  m_ShadowResolution: 1
+  m_ShadowCustomResolution: 2048
+  m_ShadowNearPlane: 0.20000000298023224
+  m_ShadowDistance: 50
+  m_ShadowProjection: 0
+  m_LightShadowCasterMode: 0
+  m_RenderingLayerMask:
+    serializedVersion: 2
+    m_Bits: 1
+  m_CookieSize: 10
+  m_DrawDistance: 500
+  m_Glare: {fileID: 0}
+  m_GlareType: 0
+  m_GlareStrength: 0
+  m_GlareSize: 0
+  m_GlareRotation: 0
+  m_GlareOffset: {x: 0, y: 0}
+  m_GlareIntensity: 0
+  m_GlareBloom: 0
+  m_GlareHalo: 0
+  m_GlareStreaks: 0
+  m_GlareTint: {r: 1, g: 1, b: 1, a: 1}
+  m_GlareTexture: {fileID: 0}
+  m_GlareMaterial: {fileID: 0}
+  m_GlareMask: {fileID: 0}
+  m_GlareMaskInv: 0
+  m_GlareMaskSoftness: 0
+  m_GlareMaskRange: {x: 0, y: 1}
+  m_GlareMaskShift: {x: 0, y: 0}
+  m_GlareMaskTint: {r: 1, g: 1, b: 1, a: 1}
+  m_GlareMaskBlend: 0
+  m_GlareMaskBlendMode: 0
+  m_GlareMaskOpacity: 1
+  m_GlareMaskScale: 1
+  m_GlareMaskRotation: 0
+  m_GlareMaskOffset: {x: 0, y: 0}
+  m_GlareMaskTiling: {x: 1, y: 1}
+  m_GlareMaskOffsetU: 0
+  m_GlareMaskOffsetV: 0
+  m_GlareMaskTilingU: 1
+  m_GlareMaskTilingV: 1
+  m_GlareMaskRotationU: 0
+  m_GlareMaskRotationV: 0
+  m_GlareMaskOffsetUV: {x: 0, y: 0}
+  m_GlareMaskTilingUV: {x: 1, y: 1}
+  m_GlareMaskRotationUV: 0
+--- !u!21 &100200001
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0.7071067690844727, y: 0, z: 0, w: 0.7071067690844727}
+  m_LocalPosition: {x: 0, y: 5, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_RootOrder: 1
+--- !u!1 &1003
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 100300000}
+  - component: {fileID: 100300001}
+  - component: {fileID: 100300002}
+  m_Layer: 0
+  m_Name: Player
+  m_TagString: Player
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!21 &100300000
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_RootOrder: 2
+--- !u!74 &100300001
+SpriteRenderer:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 2
+  m_Enabled: 1
+  m_Sprite: {fileID: 0}
+  m_Color: {r: 1, g: 1, b: 1, a: 1}
+  m_FlipX: 0
+  m_FlipY: 0
+  m_DrawMode: 0
+  m_Size: {x: 1, y: 1}
+  m_AdaptiveModeThreshold: 0.009999999776482544
+  m_MaskInteraction: 0
+  m_SpriteSortPoint: 0
+--- !u!23 &100300002
+Rigidbody2D:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 3
+  m_Enabled: 1
+  m_Mass: 1
+  m_LinearDrag: 0
+  m_AngularDrag: 0.05000000074505806
+  m_GravityScale: 1
+  m_SleepMode: 0
+  m_CollisionDetectionMode: 0
+  m_Constraints: 0
+  m_LinearVelocity: {x: 0, y: 0}
+  m_AngularVelocity: 0
+  m_Debug: 0
+--- !u!1 &1004
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 100400000}
+  - component: {fileID: 100400001}
+  - component: {fileID: 100400002}
+  m_Layer: 0
+  m_Name: Ground
+  m_TagString: Ground
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!21 &100400000
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: -5, z: 0}
+  m_LocalScale: {x: 10, y: 1, z: 1}
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_RootOrder: 3
+--- !u!74 &100400001
+SpriteRenderer:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 2
+  m_Enabled: 1
+  m_Sprite: {fileID: 0}
+  m_Color: {r: 1, g: 1, b: 1, a: 1}
+  m_FlipX: 0
+  m_FlipY: 0
+  m_DrawMode: 0
+  m_Size: {x: 1, y: 1}
+  m_AdaptiveModeThreshold: 0.009999999776482544
+  m_MaskInteraction: 0
+  m_SpriteSortPoint: 0
+--- !u!22 &100400002
+BoxCollider2D:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 2
+  m_Enabled: 1
+  m_IsTrigger: 0
+  m_Size: {x: 10, y: 1}
+  m_Offset: {x: 0, y: 0}
+--- !u!1 &1005
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 100500000}
+  - component: {fileID: 100500001}
+  - component: {fileID: 100500002}
+  m_Layer: 0
+  m_Name: Platform
+  m_TagString: Ground
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!21 &100500000
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 3, y: -2, z: 0}
+  m_LocalScale: {x: 2, y: 1, z: 1}
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_RootOrder: 4
+--- !u!74 &100500001
+SpriteRenderer:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 2
+  m_Enabled: 1
+  m_Sprite: {fileID: 0}
+  m_Color: {r: 1, g: 1, b: 1, a: 1}
+  m_FlipX: 0
+  m_FlipY: 0
+  m_DrawMode: 0
+  m_Size: {x: 1, y: 1}
+  m_AdaptiveModeThreshold: 0.009999999776482544
+  m_MaskInteraction: 0
+  m_SpriteSortPoint: 0
+--- !u!22 &100500002
+BoxCollider2D:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 2
+  m_Enabled: 1
+  m_IsTrigger: 0
+  m_Size: {x: 2, y: 1}
+  m_Offset: {x: 0, y: 0}
+--- !u!1 &1006
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 100600000}
+  - component: {fileID: 100600001}
+  - component: {fileID: 100600002}
+  m_Layer: 0
+  m_Name: Enemy
+  m_TagString: Enemy
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!21 &100600000
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 5, y: -4, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_RootOrder: 5
+--- !u!74 &100600001
+SpriteRenderer:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 2
+  m_Enabled: 1
+  m_Sprite: {fileID: 0}
+  m_Color: {r: 1, g: 1, b: 1, a: 1}
+  m_FlipX: 0
+  m_FlipY: 0
+  m_DrawMode: 0
+  m_Size: {x: 1, y: 1}
+  m_AdaptiveModeThreshold: 0.009999999776482544
+  m_MaskInteraction: 0
+  m_SpriteSortPoint: 0
+--- !u!23 &100600002
+Rigidbody2D:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 3
+  m_Enabled: 1
+  m_Mass: 1
+  m_LinearDrag: 0
+  m_AngularDrag: 0.05000000074505806
+  m_GravityScale: 0
+  m_SleepMode: 0
+  m_CollisionDetectionMode: 0
+  m_Constraints: 0
+  m_LinearVelocity: {x: 0, y: 0}
+  m_AngularVelocity: 0
+  m_Debug: 0
+--- !u!1 &1007
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 100700000}
+  - component: {fileID: 100700001}
+  - component: {fileID: 100700002}
+  m_Layer: 0
+  m_Name: Collectible
+  m_TagString: Collectible
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!21 &100700000
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 2, y: -1, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_RootOrder: 6
+--- !u!74 &100700001
+SpriteRenderer:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 2
+  m_Enabled: 1
+  m_Sprite: {fileID: 0}
+  m_Color: {r: 1, g: 1, b: 1, a: 1}
+  m_FlipX: 0
+  m_FlipY: 0
+  m_DrawMode: 0
+  m_Size: {x: 1, y: 1}
+  m_AdaptiveModeThreshold: 0.009999999776482544
+  m_MaskInteraction: 0
+  m_SpriteSortPoint: 0
+--- !u!22 &100700002
+CircleCollider2D:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 2
+  m_Enabled: 1
+  m_IsTrigger: 1
+  m_Radius: 0.5
+  m_Offset: {x: 0, y: 0}
